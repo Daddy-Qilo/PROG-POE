@@ -1,0 +1,17 @@
+# Java/IDE
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+out/
+dist/
+nbproject/private/
+nbproject/
+*.iml
+.idea/
+*.classpath
+*.project
+.settings/
+.DS_Store
